@@ -23,7 +23,7 @@ export function Hero() {
         className="absolute inset-0 opacity-70"
         aria-hidden
         style={{
-          backgroundImage: "url(/hero-poster.svg)",
+          backgroundImage: `url(${process.env.NEXT_PUBLIC_BASE_PATH || ""}/hero-poster.svg)`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
