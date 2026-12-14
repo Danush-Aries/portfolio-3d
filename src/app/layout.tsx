@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     template: "%s · Dhanush Shankar",
   },
   description:
-    "I build the AI. I break the AI. I ship with the AI. Full-stack agent engineer — Anthropic SDK, MCP servers, red-team labs. Five products live, one active ~/.claude/ folder.",
+    "I build the AI. I break the AI. I ship with the AI. 2026 CSE graduate building AI agents, full-stack software and security tools. Explore projects, technical skills and contact information.",
   keywords: [
     "agent engineer",
     "AI engineer",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Dhanush Shankar — full-stack agent engineer",
     description:
-      "I build the AI. I break the AI. I ship with the AI. Five products live, one active ~/.claude/ folder.",
+      "I build the AI. I break the AI. I ship with the AI. AI agents, security engineering and full-stack projects.",
     url: SITE_URL,
     siteName: "dhanush.dev",
     type: "website",
@@ -79,7 +79,7 @@ const personJsonLd = {
   image: `${SITE_URL}/opengraph-image`,
   jobTitle: "Full-stack agent engineer",
   description:
-    "Final-year engineering student in Bangalore. Builds and red-teams LLM agents. Ships with Claude + MCP.",
+    "2026 Computer Science and Engineering graduate building AI agents, full-stack applications and security tools.",
   email: "mailto:danushankar3@gmail.com",
   address: {
     "@type": "PostalAddress",
