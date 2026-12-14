@@ -79,7 +79,7 @@ export function ProjectPanel({ project, active, onEnter }: Props) {
 
       <div className="flex flex-wrap gap-3 pt-4">
         <a
-          href={`/work/${project.slug}`}
+          href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/work/${project.slug}/`}
           className={clsx(
             "group inline-flex items-center gap-2 border px-4 py-2 font-mono text-sm transition-all",
             ACCENT_CLASS[project.accent],
