@@ -42,11 +42,10 @@ export function Contact() {
         >
           Hire me,
           <br />
-          <span className="text-[color:var(--accent)]">or break me.</span>
+          <span className="text-[color:var(--accent)]">let’s build.</span>
         </h2>
         <p className="mt-6 max-w-[54ch] text-[15px] leading-[1.65] text-[color:var(--text)]/80">
-          I&apos;m looking for AI engineering or AI-security internships.
-          Frictionless email path if you&apos;ve already decided.
+          I&apos;m available for entry-level AI, software engineering and cybersecurity roles, as well as paid internships. Open to Bangalore and remote opportunities.
         </p>
 
         <div className="mt-12 border border-[color:var(--muted)]/25 bg-[color:var(--surface)]/50">
@@ -69,7 +68,7 @@ export function Contact() {
                     href={l.href}
                     target={l.label === "email" ? undefined : "_blank"}
                     rel="noopener noreferrer"
-                    className="text-[color:var(--accent2)] underline-offset-4 hover:text-[color:var(--accent)] hover:underline"
+                    className="min-w-0 break-all text-[color:var(--accent2)] underline-offset-4 hover:text-[color:var(--accent)] hover:underline"
                   >
                     {l.value}
                   </a>

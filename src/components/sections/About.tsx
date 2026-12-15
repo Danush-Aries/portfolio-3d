@@ -34,18 +34,10 @@ export function About() {
 {AVATAR}
             </pre>
             <p className="mt-8 text-[15px] leading-[1.65] text-[color:var(--text)]/85">
-              I&apos;m a final-year B.Tech CSE student who spends every hour
-              outside class designing agents that do things in the real world
-              &mdash; read files, drive browsers, triage CVEs, run desktops,
-              defend LLMs from themselves.
+              I&apos;m a 2026 B.Tech CSE graduate from GITAM Bangalore. I build tool-using AI agents, web applications and security projects with a focus on reliability and practical automation.
             </p>
             <p className="mt-4 text-[15px] leading-[1.65] text-[color:var(--text)]/85">
-              I work with Claude Code + MCP the way most people work with an
-              IDE. Zero job history. Five solo AI products live. One very active{" "}
-              <span className="font-mono text-[color:var(--accent2)]">
-                ~/.claude/
-              </span>{" "}
-              folder.
+              My work spans Python, TypeScript, Next.js, retrieval-augmented generation and MCP. I enjoy turning ideas into usable software, testing edge cases and documenting technical decisions.
             </p>
             <p className="mt-4 text-[15px] leading-[1.65] text-[color:var(--text)]/85">
               The AI + cybersec + vibe-coding threads aren&apos;t three careers

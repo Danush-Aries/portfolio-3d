@@ -23,7 +23,7 @@ export function Hero() {
         className="absolute inset-0 opacity-70"
         aria-hidden
         style={{
-          backgroundImage: "url(/hero-poster.svg)",
+          backgroundImage: `url(${process.env.NEXT_PUBLIC_BASE_PATH || ""}/hero-poster.svg)`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
@@ -63,11 +63,7 @@ export function Hero() {
           </div>
 
           <p className="mt-6 max-w-[54ch] text-[15px] leading-[1.65] text-[color:var(--muted)] md:text-base">
-            Final-year engineering student. Five solo AI products live, one
-            adversarial LLM lab, and a very active{" "}
-            <span className="font-mono text-[color:var(--accent2)]">~/.claude/</span>{" "}
-            folder. Above is the actual attack surface I model against every day
-            — MCP tools, models, and the trust boundaries between them.
+            2026 B.Tech CSE graduate building practical AI agents, full-stack applications and security tools. Exploring reliable automation, model evaluation and the trust boundaries between models and tools.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
