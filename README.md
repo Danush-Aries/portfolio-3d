@@ -1,4 +1,4 @@
-# portfolio-3d
+# 3D Engineering Portfolio
 
 A dark, terminal-grade 3D portfolio for Dhanush Shankar — agent engineer.
 Built with Next.js 15/16 App Router, React Three Fiber, and Framer Motion.
@@ -21,7 +21,7 @@ Live tagline: **I build the AI. I break the AI. I ship with the AI.**
 4. **Now** — monthly ship log with status glyphs
 5. **Contact** — terminal-styled contact block with copy-to-clipboard
 
-## Run locally
+## Quickstart
 
 ```bash
 npm install
@@ -55,7 +55,7 @@ src/
 └── lib/                 # projects, skills, hooks
 ```
 
-Crafted with three.js + claude.
+See the [main portfolio](https://danush-aries.github.io/Danush-Aries/) for the original showcase.
 
 ## License
 
