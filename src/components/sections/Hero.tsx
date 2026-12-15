@@ -4,26 +4,27 @@ import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import { TerminalText } from "@/components/ui/TerminalText";
 
-// Split the 3D bundle: DOM paints instantly, HeroGraph loads client-side only.
 const HeroGraph = dynamic(
   () => import("@/components/scene/HeroGraph").then((m) => m.HeroGraph),
   { ssr: false, loading: () => null }
 );
 
+// Use basePath for GitHub Pages deployment
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 export function Hero() {
+  const posterUrl = `${basePath}/hero-poster.svg`;
+
   return (
     <section
       id="hero"
       className="relative flex min-h-screen w-full items-center overflow-hidden"
     >
-      {/* Static poster shows immediately while the 3D bundle downloads.
-          HeroGraph unmounts it once ready. Both live under a Suspense so the DOM
-          text (the LCP element) is never blocked by shader compile. */}
       <div
         className="absolute inset-0 opacity-70"
         aria-hidden
         style={{
-          backgroundImage: "url(/hero-poster.svg)",
+          backgroundImage: `url(${posterUrl})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
@@ -32,7 +33,6 @@ export function Hero() {
         <HeroGraph />
       </Suspense>
 
-      {/* Foreground DOM — this is the LCP element. Real text, no canvas. */}
       <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 gap-12 px-6 py-24 md:grid-cols-12 md:px-20">
         <div className="md:col-span-8">
           <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-[color:var(--accent)]/80">
@@ -93,7 +93,6 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Legend chip bottom-right */}
       <div className="pointer-events-none absolute bottom-6 right-6 z-10 hidden font-mono text-[11px] text-[color:var(--muted)] md:block">
         <div className="flex flex-col gap-1 border border-[color:var(--muted)]/25 bg-[color:var(--surface)]/70 px-3 py-2 backdrop-blur">
           <div className="text-[color:var(--muted)]/80">// legend</div>
@@ -120,7 +119,6 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Scroll indicator */}
       <div className="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2">
         <span className="font-mono text-[11px] uppercase tracking-widest text-[color:var(--muted)]">
           scroll &darr;
